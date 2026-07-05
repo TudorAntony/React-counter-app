@@ -1,0 +1,58 @@
+.counter-container {
+  max-width: 400px;
+  margin: 80px auto;
+  padding: 32px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.count-display {
+  font-size: 4rem;
+  font-weight: bold;
+  margin: 16px 0;
+  color: #0d3326;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.btn {
+  padding: 10px 20px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+.btn-increment {
+  background-color: #5bb8a0;
+  color: white;
+}
+
+.btn-decrement {
+  background-color: #e57373;
+  color: white;
+}
+
+.btn-reset {
+  background-color: #f5f0e8;
+  color: #0d3326;
+}
+
+.limit-message {
+  margin-top: 16px;
+  color: #e57373;
+  font-weight: 600;
+}
